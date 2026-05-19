@@ -1,0 +1,10 @@
+building a mobile backend 
+1)model:
+username,location,salary,job_type,is_Active,added_date
+2)will create a modelserializer like jobserializer
+3)localhost:api/jobs/
+localhost:api/jobs/<id>
+4)implement a filter in viewsets or in any class based views using filter method only based on jobtype,location,salary range
+5)permission_classes = [isauthenticated] in class based views we need to write in a class while posting this so any user based upon his prefrences he can apply
+
+
